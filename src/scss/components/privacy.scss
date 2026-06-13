@@ -1,5 +1,5 @@
 .policy-section {
-  background: #f5f5f5;
+  background: #fafafa;
   padding-top: 104px;
   padding-bottom: 40px;
 
@@ -11,13 +11,13 @@
 
 .policy-section h1 {
   text-shadow: 1px 1px 2px rgba(75, 75, 75, 0.4);
-  font-family: 'Braah One', sans-serif;
-  font-weight: 400;
+  font-family: 'Baloo 2', sans-serif;
+  font-weight: 800;
   font-size: 32px;
   line-height: 1.5;
   text-transform: uppercase;
   text-align: center;
-  color: #1e7ccd;
+  color: #315c98;
   margin-bottom: 64px;
 
   @include media(desktop) {
@@ -28,12 +28,12 @@
 }
 
 .policy-section h2 {
-  font-family: 'Funnel Sans', sans-serif;
-  font-weight: 300;
+  font-family: 'Baloo 2', sans-serif;
+  font-weight: 400;
   font-size: 20px;
   line-height: 1.5;
   text-transform: uppercase;
-  color: #624d44;
+  color: #1e345c;
   margin-bottom: 16px;
 
   @include media(desktop) {
@@ -41,12 +41,12 @@
 }
 
 .policy-section h3 {
-  font-family: 'Funnel Sans', sans-serif;
-  font-weight: 300;
+  font-family: 'Baloo 2', sans-serif;
+  font-weight: 400;
   font-size: 20px;
   line-height: 1.5;
   text-transform: uppercase;
-  color: #624d44;
+  color: #1e345c;
   margin-bottom: 16px;
 
   @include media(desktop) {
@@ -54,12 +54,12 @@
 }
 
 .policy-section h4 {
-  font-family: 'Funnel Sans', sans-serif;
-  font-weight: 300;
+  font-family: 'Baloo 2', sans-serif;
+  font-weight: 400;
   font-size: 20px;
   line-height: 1.5;
   text-transform: uppercase;
-  color: #624d44;
+  color: #1e345c;
   margin-bottom: 16px;
 
   @include media(desktop) {
@@ -67,11 +67,11 @@
 }
 
 .policy-section p {
-  font-family: 'Funnel Sans', sans-serif;
-  font-weight: 300;
+  font-family: 'Baloo 2', sans-serif;
+  font-weight: 400;
   font-size: 14px;
   line-height: 1.5;
-  color: #232323;
+  color: #1e345c;
   margin-bottom: 16px;
 
   @include media(desktop) {
@@ -79,11 +79,11 @@
 }
 
 .policy-section li {
-  font-family: 'Funnel Sans', sans-serif;
-  font-weight: 300;
+  font-family: 'Baloo 2', sans-serif;
+  font-weight: 400;
   font-size: 14px;
   line-height: 1.5;
-  color: #232323;
+  color: #1e345c;
   margin-bottom: 16px;
 
   @include media(desktop) {
@@ -93,6 +93,7 @@
 .policy-section a {
   text-decoration: underline;
   text-decoration-skip-ink: none;
+  word-break: break-all;
 
   @include media(desktop) {
   }

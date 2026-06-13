@@ -1,5 +1,4 @@
 .contact-section {
-  background: #e1eef9;
 }
 
 .contact-section-wrapper {
@@ -8,7 +7,7 @@
 }
 
 .contact-bg-wrapper {
-  padding-top: 80px;
+  padding-top: 64px;
   max-width: 375px;
   margin-left: auto;
   margin-right: auto;
@@ -46,17 +45,18 @@
 }
 
 .contact-email-link {
-  font-family: 'Funnel Sans', sans-serif;
-  font-weight: 300;
-  font-size: 24px;
+  font-family: 'Baloo 2', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
   line-height: 1.5;
-  color: #232323;
+  color: #fafafa;
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 16px;
 
   @include media(desktop) {
+    font-size: 24px;
   }
 }
 

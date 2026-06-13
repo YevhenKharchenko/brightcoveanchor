@@ -1,14 +1,19 @@
 .gameplay-section {
-  background: #e1eef9;
+  @include media(desktop) {
+    background: #1e345c;
+    background-image: url(../img/gameplay/gameplay-bg-desk.png);
+    background-repeat: no-repeat;
+    background-position: top 67px center;
+    background-size: auto;
+  }
 }
 
 .gameplay-bg-wrapper {
-  padding-top: 80px;
+  padding-top: 64px;
   padding-bottom: 80px;
   max-width: 375px;
   margin-left: auto;
   margin-right: auto;
-  overflow: hidden;
 
   @include media(desktop) {
     max-width: 1440px;
@@ -26,8 +31,6 @@
 }
 
 .gameplay-subtitle {
-  margin-bottom: 64px;
-
   @include media(desktop) {
   }
 }
@@ -39,34 +42,37 @@
   gap: 32px;
 
   @include media(desktop) {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
   }
 }
 
 .gameplay-slide {
-  box-shadow: 0 4px 4px 0 rgba(75, 75, 75, 0.2);
-  background: #f5f5f5;
-  border-radius: 12px;
-  padding: 16px 15px;
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 16px;
 
   @include media(desktop) {
-    padding: 16px 32px;
-    flex-direction: row;
-    justify-content: space-between;
-    gap: 32px;
+    gap: 24px;
     width: 100%;
-    max-width: 996px;
+    max-width: 343px;
 
-    &:nth-child(even) {
-      flex-direction: row-reverse;
+    &:nth-child(1) {
+      max-width: 420px;
+    }
+
+    &:nth-child(2) {
+      max-width: 420px;
     }
   }
 }
 
 .gameplay-img {
+  box-shadow: 0 2px 4px 0 rgba(11, 7, 98, 0.6);
+  border-radius: 16px;
+
   @include media(desktop) {
   }
 }
@@ -78,33 +84,29 @@
   gap: 8px;
 
   @include media(desktop) {
-    width: 100%;
-    max-width: 460px;
   }
 }
 
 .gameplay-item-title {
-  font-family: 'Funnel Sans', sans-serif;
+  font-family: 'Baloo 2', sans-serif;
   font-weight: 400;
   font-size: 24px;
   line-height: 1.5;
   text-align: center;
-  color: #624d44;
+  color: #a7bcda;
 
   @include media(desktop) {
   }
 }
 
 .gameplay-item-text {
-  font-family: 'Funnel Sans', sans-serif;
-  font-weight: 300;
+  font-family: 'Baloo 2', sans-serif;
+  font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
   text-align: center;
-  color: #232323;
-  max-width: 253px;
+  color: #fafafa;
 
   @include media(desktop) {
-    max-width: max-content;
   }
 }
